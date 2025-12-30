@@ -1,0 +1,21 @@
+.wa-float {
+    position: fixed;
+    right: 20px;
+    bottom: 22px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+    z-index: 20;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.wa-float:hover {
+    background: var(--accent);
+    transform: translateY(-2px);
+}

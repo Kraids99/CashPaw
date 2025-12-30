@@ -1,0 +1,52 @@
+.template-section {
+    margin-top: -50px;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+.template-box {
+    padding: 32px;
+    border-radius: 22px;
+    background: white;
+    border: 1px solid var(--border);
+}
+
+.template-box p {
+    font-size: clamp(0.3rem, 3vw, 0.9rem);
+    line-height: 1.5;
+}
+
+.template-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    font-size: clamp(0.9rem, 4vw, 1rem);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.template-cta:hover {
+    background: var(--accent-dark);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 520px) {
+    .template-cta {
+        padding: 5px 15px;
+        border-radius: 999px;
+        border: none;
+        font-size: 0.9rem;
+    }
+}
+
+.donation-note {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: clamp(0.3rem, 3vw, 0.9rem);
+}
